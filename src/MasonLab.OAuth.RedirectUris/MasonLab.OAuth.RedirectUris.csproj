@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+    <PackageId>MasonLab.OAuth.RedirectUris</PackageId>
+    <Description>Decide which OAuth redirect URIs a client may register and match them at sign-in, following RFC 8252 for native apps and the OAuth security best practice (RFC 9700): https anywhere, http only on a loopback IP with any port at sign-in, private-use reverse-domain schemes for public clients only, and no fragments, user info or wildcards. Works with OpenIddict, Duende IdentityServer, dynamic client registration and MCP servers.</Description>
+    <PackageTags>oauth;oauth2;openid-connect;redirect-uri;rfc8252;rfc9700;native-apps;dynamic-client-registration;mcp;openiddict</PackageTags>
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="MasonLab.OAuth.RedirectUris.Tests" />
+  </ItemGroup>
+</Project>
