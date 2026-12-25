@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MasonLab.OAuth.RedirectUris/MasonLab.OAuth.RedirectUris.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MasonLab.OAuth.RedirectUris.Tests/MasonLab.OAuth.RedirectUris.Tests.csproj" />
+  </Folder>
+</Solution>

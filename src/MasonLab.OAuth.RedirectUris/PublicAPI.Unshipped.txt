@@ -1,0 +1,40 @@
+#nullable enable
+MasonLab.OAuth.RedirectUris.ClientKind
+MasonLab.OAuth.RedirectUris.ClientKind.Confidential = 0 -> MasonLab.OAuth.RedirectUris.ClientKind
+MasonLab.OAuth.RedirectUris.ClientKind.Public = 1 -> MasonLab.OAuth.RedirectUris.ClientKind
+MasonLab.OAuth.RedirectUris.RedirectUriMatcher
+MasonLab.OAuth.RedirectUris.RedirectUriPolicy
+MasonLab.OAuth.RedirectUris.RedirectUriPolicy.<Clone>$() -> MasonLab.OAuth.RedirectUris.RedirectUriPolicy!
+MasonLab.OAuth.RedirectUris.RedirectUriPolicy.AllowHttpOnAnyHost.get -> bool
+MasonLab.OAuth.RedirectUris.RedirectUriPolicy.AllowHttpOnAnyHost.init -> void
+MasonLab.OAuth.RedirectUris.RedirectUriPolicy.AllowLocalhostName.get -> bool
+MasonLab.OAuth.RedirectUris.RedirectUriPolicy.AllowLocalhostName.init -> void
+MasonLab.OAuth.RedirectUris.RedirectUriPolicy.Equals(MasonLab.OAuth.RedirectUris.RedirectUriPolicy? other) -> bool
+MasonLab.OAuth.RedirectUris.RedirectUriPolicy.RedirectUriPolicy() -> void
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.Fragment = 1 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.HttpNotLoopback = 4 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.LocalhostName = 5 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.NotAbsolute = 0 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.PrivateSchemeForConfidentialClient = 7 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.PrivateSchemeNotReverseDomain = 8 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.PrivateSchemeWithAuthority = 9 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.UnsafeScheme = 6 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.UserInfo = 2 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRefusal.Wildcard = 3 -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal
+MasonLab.OAuth.RedirectUris.RedirectUriRules
+override MasonLab.OAuth.RedirectUris.RedirectUriPolicy.Equals(object? obj) -> bool
+override MasonLab.OAuth.RedirectUris.RedirectUriPolicy.GetHashCode() -> int
+override MasonLab.OAuth.RedirectUris.RedirectUriPolicy.ToString() -> string!
+static MasonLab.OAuth.RedirectUris.RedirectUriMatcher.Matches(string? registered, string? requested, MasonLab.OAuth.RedirectUris.RedirectUriPolicy? policy = null) -> bool
+static MasonLab.OAuth.RedirectUris.RedirectUriMatcher.MatchesAny(System.Collections.Generic.IEnumerable<string!>! registered, string? requested, MasonLab.OAuth.RedirectUris.RedirectUriPolicy? policy = null) -> bool
+static MasonLab.OAuth.RedirectUris.RedirectUriPolicy.operator !=(MasonLab.OAuth.RedirectUris.RedirectUriPolicy? left, MasonLab.OAuth.RedirectUris.RedirectUriPolicy? right) -> bool
+static MasonLab.OAuth.RedirectUris.RedirectUriPolicy.operator ==(MasonLab.OAuth.RedirectUris.RedirectUriPolicy? left, MasonLab.OAuth.RedirectUris.RedirectUriPolicy? right) -> bool
+static MasonLab.OAuth.RedirectUris.RedirectUriPolicy.Strict.get -> MasonLab.OAuth.RedirectUris.RedirectUriPolicy!
+static MasonLab.OAuth.RedirectUris.RedirectUriRules.AsOrigin(string? value) -> string?
+static MasonLab.OAuth.RedirectUris.RedirectUriRules.Check(string? value, MasonLab.OAuth.RedirectUris.ClientKind kind, MasonLab.OAuth.RedirectUris.RedirectUriPolicy? policy = null) -> MasonLab.OAuth.RedirectUris.RedirectUriRefusal?
+static MasonLab.OAuth.RedirectUris.RedirectUriRules.Describe(MasonLab.OAuth.RedirectUris.RedirectUriRefusal refusal) -> string!
+static MasonLab.OAuth.RedirectUris.RedirectUriRules.IsAllowed(string? value, MasonLab.OAuth.RedirectUris.ClientKind kind, MasonLab.OAuth.RedirectUris.RedirectUriPolicy? policy = null) -> bool
+static MasonLab.OAuth.RedirectUris.RedirectUriRules.IsLoopback(string? value, MasonLab.OAuth.RedirectUris.RedirectUriPolicy? policy = null) -> bool
+static MasonLab.OAuth.RedirectUris.RedirectUriRules.IsPrivateScheme(string? value) -> bool
+static MasonLab.OAuth.RedirectUris.RedirectUriRules.SourceOf(string? value) -> string?
